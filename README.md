@@ -1,6 +1,8 @@
 # ClearTrace: Consent-Based Personal Data Removal
 
-Live Deployment: https://cleartrace.poorvith007.workers.dev  
+> **Hackathon Project:** Built as a hackathon prototype for consent-governed personal data discovery and DPDP erasure workflows.
+
+Live Deployment (GitHub Pages): https://poorvith-mp.github.io/cleartrace/  
 Repository: https://github.com/poorvith-mp/cleartrace
 
 ClearTrace is an automated, consent-governed personal data discovery and removal platform. It enables individuals facing stalking, harassment, or financial fraud risks to audit exposed phone numbers, physical addresses, and workplace records across online data brokers, authorize removal under Section 12 of India's Digital Personal Data Protection (DPDP) Act 2023, dispatch formal legal erasure notices, and continuously verify delisting via automated re-scans.
